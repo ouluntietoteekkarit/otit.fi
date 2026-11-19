@@ -1,11 +1,32 @@
 name: otit
-
 services:
-  server:
-    image: hugomods/hugo:non-root
-    command: server -D --poll 700ms
-    volumes:
-      - ./:/src
-      - ~/hugo_cache:/tmp/hugo_cache
+  website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BASE_URL: "http://localhost:8080/"
+
     ports:
-      - "1313:1313"
+      - "127.0.0.1:8080:8080"
+
+    read_only: true
+
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777
+
+    cap_drop:
+      - ALL
+
+    security_opt:
+      - no-new-privileges:true
+
+    mem_limit: 256m
+    cpus: 1.0
+    pids_limit: 128
+
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "3"
