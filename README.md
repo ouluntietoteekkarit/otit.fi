@@ -9,6 +9,9 @@ Found at https://otit.fi
 
 ## Usage
 
+- Start the production container with `docker compose up --build -d`. It serves the generated site at `http://127.0.0.1:8080`. For public deployment, configure a host reverse proxy to terminate HTTPS for `otit.fi` and forward requests to that address. Rebuild the image when site content changes.
+- Start the live-reload development server with `docker compose -f compose.dev.yaml up` and open `http://127.0.0.1:1313`.
+
 - [Install Hugo](https://gohugo.io/getting-started/installing/)
   - Tested with version v0.80.0
 

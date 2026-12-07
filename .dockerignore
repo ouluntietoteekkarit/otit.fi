@@ -1,0 +1,17 @@
+**
+!config.toml
+!archetypes/
+!archetypes/**
+!content/
+!content/**
+!layouts/
+!layouts/**
+!static/
+!static/**
+!themes/
+!themes/**
+!nginx.conf
+**/.git
+**/.git/**
+**/.env*
+**/*secret*
