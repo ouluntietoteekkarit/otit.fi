@@ -13,6 +13,7 @@ menu:
   - [1/2026](2018-2027/terminaali2601.pdf)
   - [2/2026](2018-2027/terminaali2602.pdf)
   - [3/2026](2018-2027/terminaali2603.pdf)
+  - [4/2026](2018-2027/terminaali2604.pdf)
   - [Fuksinaamasto/2026](2018-2027/terminaali2603liite.pdf)
 - ### 2025
   - [1/2025](2018-2027/terminaali2501.pdf)
